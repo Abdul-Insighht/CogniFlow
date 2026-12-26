@@ -1,5 +1,9 @@
 # CogniFlow
 
+[![Hackathon](https://img.shields.io/badge/USAII%20Global%20AI-Top%20100%20Globally-gold)](https://github.com/Abdul-Insighht/CogniFlow)
+[![Python](https://img.shields.io/badge/Python-AI%20Planning-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+
+
 CogniFlow is an original hackathon demo for an emotionally aware second brain for university students. It combines task planning, local knowledge memory, cognitive state detection, and human-approved recommendations in one browser-based prototype.
 
 The demo is designed for the June 14-21, 2026 build window and uses only original code plus standard browser APIs. It does not require paid APIs, cloud storage, personal datasets, or proprietary data.
@@ -99,3 +103,13 @@ The prototype uses transparent analytics so judges can see the reasoning. A prod
 
 CogniFlow is decision support, not therapy, diagnosis, or a replacement for human judgment. The student controls whether a plan is accepted. The demo keeps data in the local browser and exposes the detected signals behind the recommendation.
 
+
+## Installation & Usage
+```bash
+git clone https://github.com/Abdul-Insighht/CogniFlow.git
+cd CogniFlow
+pip install -r requirements.txt
+```
+
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
